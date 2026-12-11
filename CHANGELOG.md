@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **New: Isometric 404 and Isometric Error.** Status-page illustrations on one isometric wireframe web page. 404 in three versions (wireframe, neon, voxel); Error in six (glitch, plug, cable, fuse, socket, strike). Colours are props; reduced motion shows the finished drawing.
+
 - **Search (⌘K):** fixed-height panel, “Try” suggestion chips, recently opened items first, typo-tolerant “Closest matches”, close and clear buttons, kind icons and taglines on every result. Command Palette gains optional `suggestions`, `recentKey` and item `description`.
 - **Header:** GitHub button has the GitHub icon (icon-only on tablet). A top bar and a “Preparing page…” pill show while a page is loading after a click.
 
