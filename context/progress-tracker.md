@@ -5,10 +5,15 @@ Update at the start and end of every working session: what changed, what's open.
 ## Current state (2026-11-25)
 
 - Branches: `main` (production) and `dev` (integration), both on GitHub. Local work on `dev`.
-- Catalogue: **83 pieces**: 42 components, 22 blocks, 8 templates, 3 extensions, 8 games.
+- Catalogue: **85 pieces**: 44 components, 22 blocks, 8 templates, 3 extensions, 8 games.
 - Gate is green on `dev`: lint, typecheck, check:registry, build (341 static pages).
 
 ## History (most recent first)
+
+- **Isometric 404 + Isometric Error** (branch `feat/isometric-status-art`). Two new Pages components ported
+  from the Nexozar status pages: `src/library/isometric-404.tsx` (wireframe / neon / voxel) and
+  `src/library/isometric-error.tsx` (glitch / plug / cable / fuse / socket / strike), demos in `src/demos/`,
+  entries at the end of `src/catalog/components.ts`.
 
 - **Search + header polish.** ⌘K palette: fixed height, suggestion chips, recent picks (`pickui-recent`),
   typo-tolerant closest matches, close/clear buttons, keycap footer. Header: high-contrast GitHub button with
